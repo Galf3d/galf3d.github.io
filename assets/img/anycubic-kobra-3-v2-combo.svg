@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Ilustración Anycubic Kobra 3 V2 Combo">
+<rect width="320" height="240" fill="#161a1f"/>
+<g opacity=".08" stroke="#fff"><path d="M0 40h320M0 80h320M0 120h320M0 160h320M0 200h320M40 0v240M80 0v240M120 0v240M160 0v240M200 0v240M240 0v240M280 0v240"/></g>
+<rect x="70" y="40" width="12" height="150" rx="2" fill="#3a424c"/><rect x="238" y="40" width="12" height="150" rx="2" fill="#3a424c"/>
+<rect x="64" y="34" width="192" height="12" rx="3" fill="#4a535e"/>
+<rect x="70" y="92" width="180" height="10" rx="2" fill="#5a6470"/>
+<rect x="140" y="80" width="34" height="34" rx="4" fill="#2b9be8"/><rect x="152" y="114" width="10" height="10" fill="#c9ccd1"/><path d="M155 124h4l-2 6z" fill="#ffb000"/>
+<rect x="88" y="176" width="144" height="10" rx="2" fill="#2a3038"/><rect x="96" y="166" width="128" height="10" rx="2" fill="#20262d" stroke="#2b9be8" stroke-width="1"/>
+<path d="M140 166 q17 -26 34 0z" fill="#2b9be8" opacity=".55"/>
+<rect x="52" y="186" width="216" height="16" rx="4" fill="#2a3038"/><rect x="60" y="190" width="40" height="8" rx="2" fill="#2b9be8" opacity=".8"/>
+<circle cx="288" cy="70" r="20" fill="none" stroke="#5a6470" stroke-width="6"/><circle cx="288" cy="70" r="6" fill="#5a6470"/>
+<rect x="0" y="214" width="320" height="26" fill="#2b9be8"/>
+<text x="12" y="232" font-family="Oswald,Arial,sans-serif" font-size="14" font-weight="600" fill="#fff" letter-spacing="1">ANYCUBIC KOBRA 3 V2 COMBO</text>
+</svg>

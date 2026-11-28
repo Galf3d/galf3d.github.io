@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Ilustración Bambu Lab H2D">
+<rect width="320" height="240" fill="#161a1f"/>
+<g opacity=".08" stroke="#fff"><path d="M0 40h320M0 80h320M0 120h320M0 160h320M0 200h320M40 0v240M80 0v240M120 0v240M160 0v240M200 0v240M240 0v240M280 0v240"/></g>
+<rect x="60" y="24" width="200" height="180" rx="12" fill="#20262d" stroke="#4a535e" stroke-width="3"/>
+<rect x="74" y="38" width="172" height="136" rx="6" fill="#0e1013" stroke="#00ae42" stroke-width="1.5" opacity=".95"/>
+<rect x="80" y="62" width="160" height="6" rx="2" fill="#3a424c"/><rect x="138" y="54" width="30" height="24" rx="3" fill="#00ae42"/>
+<rect x="104" y="150" width="112" height="8" rx="2" fill="#2a3038"/><path d="M134 150 q26 -40 52 0z" fill="#00ae42" opacity=".6"/>
+<rect x="74" y="180" width="60" height="14" rx="3" fill="#2a3038"/><rect x="80" y="184" width="30" height="6" rx="2" fill="#00ae42"/>
+<line x1="84" y1="44" x2="110" y2="44" stroke="#fff" stroke-opacity=".15" stroke-width="3"/>
+<rect x="0" y="214" width="320" height="26" fill="#00ae42"/>
+<text x="12" y="232" font-family="Oswald,Arial,sans-serif" font-size="14" font-weight="600" fill="#fff" letter-spacing="1">BAMBU LAB H2D</text>
+</svg>
