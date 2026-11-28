@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PLC desde cero: lógica de escalera (Ladder) para principiantes | Galf3D</title>
+<meta name="description" content="Aprende qué es un PLC y cómo programar en lógica de escalera: contactos XIC y XIO, bobinas, circuito de arranque y paro, temporizador TON y contador CTU.">
+<link rel="canonical" href="https://galf3d.github.io/guias/introduccion-plc-ladder.html">
+<meta property="og:title" content="PLC desde cero: lógica de escalera (Ladder) para principiantes | Galf3D">
+<meta property="og:description" content="Aprende qué es un PLC y cómo programar en lógica de escalera: contactos XIC y XIO, bobinas, circuito de arranque y paro, temporizador TON y contador CTU.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://galf3d.github.io/guias/introduccion-plc-ladder.html">
+<meta property="og:image" content="https://galf3d.github.io/assets/og-galf3d.png">
+<meta name="theme-color" content="#0e1013">
+<meta name="google-adsense-account" content="ca-pub-5276754663237702">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5276754663237702" crossorigin="anonymous"></script>
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "PLC desde cero: qué es y cómo funciona la lógica de escalera", "description": "Aprende qué es un PLC y cómo programar en lógica de escalera: contactos XIC y XIO, bobinas, circuito de arranque y paro, temporizador TON y contador CTU.", "datePublished": "2026-11-28", "dateModified": "2026-11-28", "author": {"@type": "Organization", "name": "Galf3D"}, "publisher": {"@type": "Organization", "name": "Galf3D", "logo": {"@type": "ImageObject", "url": "https://galf3d.github.io/assets/icon-512.png"}}, "mainEntityOfPage": "https://galf3d.github.io/guias/introduccion-plc-ladder.html"}</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <a href="../index.html" class="brand"><img src="../assets/logo-horizontal-blanco.png" alt="Galf3D" style="height:38px;width:auto"><span class="sub">HERRAMIENTAS</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html#herramientas">Herramientas</a></li>
+      <li><a href="../index.html#guias" class="on">Guías</a></li>
+      <li><a href="../guias/mejores-impresoras-3d.html">Impresoras 3D</a></li>
+      <li><a href="../tienda.html">Tienda</a></li>
+      <li><a href="../acerca.html">Acerca de</a></li>
+      <li><a href="../contacto.html">Contacto</a></li>
+      <li class="nav-social">
+        <a class="soc" href="https://www.youtube.com/@Galf3D24" target="_blank" rel="noopener" aria-label="YouTube Galf3D"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg></a>
+        <a class="soc" href="https://www.tiktok.com/@galf3d024" target="_blank" rel="noopener" aria-label="TikTok Galf3D"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.3 6.3 0 1 0 5.3 6.2V8.6a8.1 8.1 0 0 0 4.7 1.5V6.8a4.8 4.8 0 0 1-4.7-4.8z"/></svg></a>
+        <a class="soc" href="https://www.facebook.com/Galf3D24" target="_blank" rel="noopener" aria-label="Facebook Galf3D"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21.9v-7.7h2.6l.4-3h-3V9.3c0-.9.3-1.5 1.5-1.5h1.6V5.1c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6v7.7h3.1z"/></svg></a>
+      </li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Abrir menú"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  </div>
+</header><main>
+<div class="wrap">
+  <nav class="crumbs"><a href="../index.html">Inicio</a> / <a href="../index.html#guias">Guías</a> / PLC desde cero: qué es y cómo funciona la lógica de escalera</nav>
+  <div class="tool-head"><h1>PLC desde cero: qué es y cómo funciona la lógica de escalera</h1><p>Ciclo de escaneo, contactos NA y NC, bobinas, arranque y paro con enclavamiento, temporizadores y contadores explicados para principiantes.</p><p class="mono" style="font-size:.75rem;margin-top:8px">Por Galf3D · Actualizado 28/11/2026</p></div>
+  <article class="guide"><p>Los PLC (Controladores Lógicos Programables) son el cerebro de casi todas las máquinas industriales: bandas transportadoras, prensas, envasadoras, robots de soldadura y líneas de ensamble. Si trabajas o quieres trabajar en mantenimiento, automatización o procesos, aprender a leer y programar un PLC te abre muchas puertas. En esta guía te explicamos desde cero <b>qué es un PLC y cómo funciona la lógica de escalera (Ladder)</b>, el lenguaje más usado en la industria. Al final puedes practicar todo en nuestro <a href="../herramientas/simulador-plc-ladder.html">simulador de lógica de escalera</a> sin instalar nada.</p>
+
+<h2>¿Qué es un PLC?</h2>
+<p>Un PLC es una computadora industrial diseñada para trabajar en ambientes difíciles: polvo, vibración, ruido eléctrico y calor. Recibe señales de <b>entradas</b> (botones, sensores, interruptores de límite), ejecuta un programa y activa <b>salidas</b> (motores, válvulas, lámparas, alarmas). A diferencia de una computadora normal, el PLC repite su programa una y otra vez, en ciclos de unos pocos milisegundos. A esto se le llama <b>ciclo de escaneo</b>:</p>
+<ol>
+<li>Lee el estado de todas las entradas.</li>
+<li>Ejecuta el programa de arriba abajo.</li>
+<li>Actualiza todas las salidas.</li>
+<li>Vuelve a empezar.</li>
+</ol>
+<p>Las marcas más comunes en México son Allen-Bradley (Rockwell), Siemens, Mitsubishi, Omron, Schneider y Delta. Cada una tiene su software (Studio 5000, TIA Portal, GX Works, etc.), pero la lógica de escalera funciona prácticamente igual en todas.</p>
+
+<h2>¿Por qué se llama "escalera"?</h2>
+<p>El Ladder nació para que los electricistas que ya sabían leer diagramas de control con relevadores pudieran programar sin aprender un lenguaje de computadora. El programa se dibuja entre dos líneas verticales (los "rieles" de alimentación) y cada línea horizontal es un <b>renglón</b> o <i>rung</i>. Visto de lejos parece una escalera. Cada renglón se lee de izquierda a derecha: si hay un camino continuo de "corriente" desde el riel izquierdo hasta la salida, la salida se activa.</p>
+
+<h2>Las instrucciones básicas</h2>
+<h3>Contacto normalmente abierto (NA / XIC)</h3>
+<p>Se dibuja como <code>-| |-</code>. Deja pasar la corriente cuando la entrada asociada está <b>activa</b>. Es como preguntar "¿está presionado el botón?".</p>
+<h3>Contacto normalmente cerrado (NC / XIO)</h3>
+<p>Se dibuja como <code>-|/|-</code>. Deja pasar cuando la entrada está <b>inactiva</b>. Se usa, por ejemplo, para un botón de paro: mientras nadie lo presiona, el circuito está completo.</p>
+<h3>Bobina de salida (OTE)</h3>
+<p>Se dibuja como <code>-( )-</code>. Se energiza cuando el renglón tiene continuidad. Representa un motor, una válvula o una lámpara.</p>
+<h3>Lógica AND y OR</h3>
+<p>Dos contactos <b>en serie</b> forman una condición AND: ambos deben cumplirse. Dos contactos <b>en paralelo</b> (una rama) forman una condición OR: basta con que se cumpla uno.</p>
+
+<h2>El circuito más importante: arranque y paro con enclavamiento</h2>
+<p>Es el primer programa que aprende todo técnico. Un motor arranca al presionar un botón de ARRANQUE y sigue encendido aunque sueltes el botón, hasta que presionas PARO.</p>
+<p class="formula">|--[ ARRANQUE ]--+--[/ PARO ]--( MOTOR )--|<br>|--[ MOTOR ]-----+</p>
+<p>Al presionar ARRANQUE, la bobina MOTOR se activa. En la rama paralela, un contacto del propio MOTOR "se enclava" y mantiene el circuito cerrado cuando sueltas el botón. Al presionar PARO (contacto NC), se rompe la continuidad y el motor se apaga. En la vida real, el botón de paro se cablea como NC físico para que, si se corta un cable, la máquina se detenga por seguridad.</p>
+
+<h2>Temporizadores y contadores</h2>
+<h3>Temporizador TON (retardo a la conexión)</h3>
+<p>Cuando su renglón se activa, empieza a contar tiempo. Al llegar al valor preestablecido (preset), activa su bit de "terminado" (DN). Si el renglón se desactiva antes, se reinicia. Sirve para cosas como "encender la banda 5 segundos después de que el sensor detecte la pieza".</p>
+<h3>Contador CTU (contador ascendente)</h3>
+<p>Suma 1 cada vez que su renglón pasa de falso a verdadero. Cuando llega al preset, activa su bit DN. Se reinicia con una instrucción RES. Ejemplo: contar 12 botellas para cerrar una caja.</p>
+
+<h2>Cómo practicar</h2>
+<ol>
+<li>Abre el <a href="../herramientas/simulador-plc-ladder.html">simulador PLC Ladder</a>.</li>
+<li>Empieza con el ejercicio de contacto y bobina, y luego el de arranque y paro.</li>
+<li>Antes de presionar cada entrada, predice qué va a pasar. Si aciertas siempre, pasa al temporizador y al contador.</li>
+<li>Dibuja en papel circuitos de la vida diaria: una puerta automática, un semáforo, una bomba que llena un tinaco con flotador alto y bajo.</li>
+</ol>
+
+<h2>Buenas prácticas que se usan en planta</h2>
+<ul>
+<li><b>Comenta todo.</b> Cada entrada, salida y renglón debe tener una descripción clara. Quien dé mantenimiento a las 3 a.m. te lo agradecerá.</li>
+<li><b>Una bobina, un solo lugar.</b> No escribas la misma salida en dos renglones distintos; el último gana y causa fallas difíciles de encontrar.</li>
+<li><b>La seguridad no depende solo del programa.</b> Los paros de emergencia y las guardas se cablean con relevadores de seguridad, no solo con lógica del PLC.</li>
+<li><b>Haz respaldos</b> antes de cualquier cambio en línea.</li>
+</ul>
+
+<h2>Preguntas frecuentes</h2>
+<details class="faq"><summary>¿Qué lenguaje de PLC conviene aprender primero?</summary><p>Ladder (diagrama de escalera). Es el más usado en mantenimiento en México y el más fácil de entender si sabes algo de electricidad. Después puedes aprender bloques de funciones (FBD), texto estructurado (ST/SCL) y SFC.</p></details>
+<details class="faq"><summary>¿Necesito comprar un PLC para aprender?</summary><p>No para empezar. Con un simulador aprendes la lógica. Más adelante, un PLC pequeño y económico (o los simuladores de los fabricantes) te sirve para practicar cableado real.</p></details>
+<details class="faq"><summary>¿Cuál es la diferencia entre XIC y XIO?</summary><p>Son los nombres de Allen-Bradley para el contacto normalmente abierto (XIC, "examine if closed") y el normalmente cerrado (XIO, "examine if open"). En Siemens se llaman contacto NA y NC.</p></details>
+</article>
+  <div class="cta-video no-print">
+  <div class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg></div>
+  <div><h3>Aprende más en video</h3><p>Suscríbete para ver contenido de automatización y programación de PLC.</p></div>
+  <a class="btn btn-primary" href="https://www.youtube.com/@Galf3D24?sub_confirmation=1" target="_blank" rel="noopener">Ver canal y suscribirme</a>
+</div>
+</div>
+<section class="no-print"><div class="wrap"><div class="sec-head"><span class="code">[»]</span><h2>Más herramientas y guías</h2></div><div class="related"><a href="../herramientas/costo-impresion-3d.html"><small>IMPRESIÓN 3D</small>Calculadora de costo de impresión 3D</a><a href="../herramientas/calculadora-filamento.html"><small>IMPRESIÓN 3D</small>Calculadora de filamento</a><a href="../herramientas/velocidades-avances-cnc.html"><small>CNC · MAQUINADO</small>Calculadora de velocidades y avances CNC</a><a href="../herramientas/cotizador-por-hora.html"><small>TALLER</small>Cotizador de trabajos por hora</a><a href="../herramientas/simulador-plc-ladder.html"><small>AUTOMATIZACIÓN</small>Simulador de lógica de escalera (PLC)</a><a href="../herramientas/conversor-unidades.html"><small>INGENIERÍA</small>Conversor de unidades industriales</a><a href="../herramientas/costo-corte-laser.html"><small>CORTE LÁSER</small>Calculadora de tiempo y costo de corte láser</a><a href="../herramientas/precio-serigrafia.html"><small>SERIGRAFÍA</small>Calculadora de precio de serigrafía</a><a href="calibrar-impresora-3d.html"><small>GUÍA · IMPRESIÓN 3D</small>Cómo calibrar tu impresora 3D paso a paso</a><a href="mejores-impresoras-3d.html"><small>GUÍA · COMPRAS</small>Mejores impresoras 3D 2026: top por marca</a><a href="que-filamento-elegir.html"><small>GUÍA · MATERIALES</small>Qué filamento elegir: PLA, PETG, ABS, ASA, TPU o Nylon</a><a href="mantenimiento-impresora-3d.html"><small>GUÍA · IMPRESIÓN 3D</small>Mantenimiento de impresora 3D: plan semanal, mensual y semestral</a><a href="corte-laser-principiantes.html"><small>GUÍA · CORTE LÁSER</small>Corte láser para principiantes: tipos, materiales y cómo cobrar</a></div></div></section>
+<section class="no-print">
+  <div class="wrap">
+    <div class="sec-head"><span class="code">[+]</span><h2>Síguenos</h2></div>
+    <div class="follow">
+      <a href="https://www.youtube.com/@Galf3D24?sub_confirmation=1" target="_blank" rel="noopener"><div class="ico yt"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg></div><div><strong>YouTube</strong><span>Tutoriales de impresión 3D, diseño y taller</span></div></a>
+      <a href="https://www.tiktok.com/@galf3d024" target="_blank" rel="noopener"><div class="ico tt"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.3 6.3 0 1 0 5.3 6.2V8.6a8.1 8.1 0 0 0 4.7 1.5V6.8a4.8 4.8 0 0 1-4.7-4.8z"/></svg></div><div><strong>TikTok</strong><span>Impresiones, procesos y trucos rápidos</span></div></a>
+      <a href="https://www.facebook.com/Galf3D24" target="_blank" rel="noopener"><div class="ico fb"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21.9v-7.7h2.6l.4-3h-3V9.3c0-.9.3-1.5 1.5-1.5h1.6V5.1c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6v7.7h3.1z"/></svg></div><div><strong>Facebook</strong><span>Novedades, productos y contacto directo</span></div></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site">
+  <div class="wrap foot">
+    <div>
+      <img src="../assets/logo-horizontal-blanco.png" alt="Galf3D" style="height:34px;width:auto">
+      <p>© <span id="year">2026</span> Galf3D · Torreón, Coahuila, México</p>
+    </div>
+    <ul>
+      <li><a href="../index.html#herramientas">Herramientas</a></li>
+      <li><a href="../index.html#guias">Guías</a></li>
+      <li><a href="../guias/mejores-impresoras-3d.html">Mejores impresoras 3D</a></li>
+      <li><a href="../tienda.html">Tienda</a></li>
+      <li><a href="../acerca.html">Acerca de</a></li>
+      <li><a href="../contacto.html">Contacto</a></li>
+      <li><a href="../privacidad.html">Política de privacidad</a></li>
+    </ul>
+    <div class="nav-social" style="display:flex">
+      <a class="soc" href="https://www.youtube.com/@Galf3D24" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg></a>
+      <a class="soc" href="https://www.tiktok.com/@galf3d024" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.3 6.3 0 1 0 5.3 6.2V8.6a8.1 8.1 0 0 0 4.7 1.5V6.8a4.8 4.8 0 0 1-4.7-4.8z"/></svg></a>
+      <a class="soc" href="https://www.facebook.com/Galf3D24" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21.9v-7.7h2.6l.4-3h-3V9.3c0-.9.3-1.5 1.5-1.5h1.6V5.1c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6v7.7h3.1z"/></svg></a>
+    </div>
+  </div>
+</footer>
+<script src="../assets/site.js"></script>
+</body></html>
