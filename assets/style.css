@@ -323,3 +323,13 @@ html[data-theme=light] input,html[data-theme=light] select,html[data-theme=light
 .nav-links{margin-left:auto}
 @media (max-width:1040px){.theme-btn{margin-left:auto}}
 @media (max-width:1280px){.brand .sub{display:none}.nav-links{gap:18px}}
+/* ===== Calculadoras financieras ===== */
+.amort{width:100%;border-collapse:collapse;font-family:var(--mono);font-size:.8rem;min-width:560px}
+.amort th,.amort td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:right;white-space:nowrap}
+.amort th{color:var(--muted);font-weight:500;background:var(--panel-2)}
+.amort td:first-child,.amort th:first-child{text-align:left}
+.card.soon{opacity:.62;cursor:default}
+.card.soon:hover{transform:none;border-color:var(--line)}
+.card.soon:hover::before{background:var(--red-dim)}
+.badge.soon{border-color:var(--warn);color:var(--warn)}
+.sec-intro{color:var(--muted);max-width:760px;margin:-6px 0 18px}
