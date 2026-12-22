@@ -322,7 +322,7 @@ html[data-theme=light] .follow .tt,html[data-theme=light] .tt-ico{background:#11
 html[data-theme=light] input,html[data-theme=light] select,html[data-theme=light] textarea{color-scheme:light}
 .nav-links{margin-left:auto}
 @media (max-width:1040px){.theme-btn{margin-left:auto}}
-@media (max-width:1280px){.brand .sub{display:none}.nav-links{gap:18px}}
+@media (max-width:1380px){.brand .sub{display:none}.nav-links{gap:18px}}
 /* ===== Calculadoras financieras ===== */
 .amort{width:100%;border-collapse:collapse;font-family:var(--mono);font-size:.8rem;min-width:560px}
 .amort th,.amort td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:right;white-space:nowrap}
