@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculadora de viajes en carretera: gasolina, casetas y presupuesto | Galf3D</title>
+<meta name="description" content="Calcula el costo de un viaje en auto: gasolina según rendimiento, casetas, hospedaje, comidas y otros gastos, en total y por persona. Gratis y fácil de usar.">
+<link rel="canonical" href="https://galf3d.github.io/herramientas/calculadora-viajes.html">
+<meta property="og:title" content="Calculadora de viajes en carretera: gasolina, casetas y presupuesto | Galf3D">
+<meta property="og:description" content="Calcula el costo de un viaje en auto: gasolina según rendimiento, casetas, hospedaje, comidas y otros gastos, en total y por persona. Gratis y fácil de usar.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://galf3d.github.io/herramientas/calculadora-viajes.html">
+<meta property="og:image" content="https://galf3d.github.io/assets/og-galf3d.png">
+<meta name="theme-color" content="#0e1013">
+<meta name="google-adsense-account" content="ca-pub-5276754663237702">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5276754663237702" crossorigin="anonymous"></script>
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de viajes en carretera", "url": "https://galf3d.github.io/herramientas/calculadora-viajes.html", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "inLanguage": "es-MX", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "MXN"}, "publisher": {"@type": "Organization", "name": "Galf3D"}}</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <a href="../index.html" class="brand"><img src="../assets/logo-horizontal-blanco.png" alt="Galf3D" style="height:38px;width:auto"><span class="sub">HERRAMIENTAS</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html#herramientas">Herramientas</a></li>
+      <li><a href="../index.html#guias">Guías</a></li>
+      <li><a href="../guias/mejores-impresoras-3d.html">Impresoras 3D</a></li>
+      <li><a href="../tienda.html">Tienda</a></li>
+      <li><a href="../acerca.html">Acerca de</a></li>
+      <li><a href="../contacto.html">Contacto</a></li>
+      <li class="nav-social">
+        <a class="soc" href="https://www.youtube.com/@Galf3D24" target="_blank" rel="noopener" aria-label="YouTube Galf3D"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg></a>
+        <a class="soc" href="https://www.tiktok.com/@galf3d024" target="_blank" rel="noopener" aria-label="TikTok Galf3D"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.3 6.3 0 1 0 5.3 6.2V8.6a8.1 8.1 0 0 0 4.7 1.5V6.8a4.8 4.8 0 0 1-4.7-4.8z"/></svg></a>
+        <a class="soc" href="https://www.facebook.com/Galf3D24" target="_blank" rel="noopener" aria-label="Facebook Galf3D"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21.9v-7.7h2.6l.4-3h-3V9.3c0-.9.3-1.5 1.5-1.5h1.6V5.1c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6v7.7h3.1z"/></svg></a>
+      </li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Abrir menú"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  </div>
+</header><main>
+<div class="wrap">
+  <nav class="crumbs"><a href="../index.html">Inicio</a> / <a href="../index.html#finanzas">Calculadoras para empleados</a> / Viajes</nav>
+  <div class="tool-head"><h1>Calculadora de viajes en carretera</h1><p>Calcula cuánto cuesta un viaje en auto: gasolina, casetas, hospedaje, comidas y otros gastos, en total y por persona.</p></div>
+  <div class="tool">
+  <div class="panel">
+    <h2>Datos del viaje</h2>
+    <div class="fields">
+      <div class="group-title">Recorrido</div>
+      <div><label for="km">Distancia de ida</label><div class="unit-in"><input id="km" type="number" min="0" step="10" value="500"><span>km</span></div></div>
+      <div><label for="redondo">Tipo de viaje</label><select id="redondo"><option value="2" selected>Redondo (ida y vuelta)</option><option value="1">Solo ida</option></select></div>
+      <div><label for="extraKm">Km extra en el destino</label><div class="unit-in"><input id="extraKm" type="number" min="0" step="10" value="60"><span>km</span></div></div>
+      <div><label for="pers">Personas</label><div class="unit-in"><input id="pers" type="number" min="1" step="1" value="4"><span>pers</span></div></div>
+      <div class="group-title">Auto y gasolina</div>
+      <div><label for="rend">Rendimiento del auto</label><div class="unit-in"><input id="rend" type="number" min="1" step="0.5" value="12"><span>km/l</span></div></div>
+      <div><label for="litro">Precio de la gasolina</label><div class="unit-in"><input id="litro" type="number" min="0" step="0.1" value="24"><span>$/l</span></div></div>
+      <div><label for="casetas">Casetas (solo ida)</label><div class="unit-in"><input id="casetas" type="number" min="0" step="10" value="450"><span>MXN</span></div></div>
+      <div class="group-title">Estancia</div>
+      <div><label for="noches">Noches de hospedaje</label><div class="unit-in"><input id="noches" type="number" min="0" step="1" value="3"><span>noches</span></div></div>
+      <div><label for="hotel">Hospedaje por noche</label><div class="unit-in"><input id="hotel" type="number" min="0" step="50" value="1400"><span>MXN</span></div></div>
+      <div><label for="comida">Comida por persona al día</label><div class="unit-in"><input id="comida" type="number" min="0" step="10" value="350"><span>MXN</span></div></div>
+      <div><label for="dias">Días de viaje</label><div class="unit-in"><input id="dias" type="number" min="1" step="1" value="4"><span>días</span></div></div>
+      <div><label for="otros">Actividades y otros gastos</label><div class="unit-in"><input id="otros" type="number" min="0" step="50" value="2000"><span>MXN</span></div></div>
+      <div><label for="colchon">Colchón para imprevistos</label><div class="unit-in"><input id="colchon" type="number" min="0" max="50" step="1" value="10"><span>%</span></div></div>
+    </div>
+  </div>
+  <div class="panel">
+    <h2>Resultado</h2>
+    <div class="readout"><div class="lbl">Costo total del viaje</div><div class="big red" id="rTot">$0.00</div><div class="small" id="rSub"></div></div>
+    <ul class="rows">
+      <li><span>Kilómetros totales</span><span id="rKm"></span></li>
+      <li><span>Litros de gasolina</span><span id="rLit"></span></li>
+      <li><span>Gasolina</span><span id="rGas"></span></li>
+      <li><span>Casetas</span><span id="rCas"></span></li>
+      <li><span>Hospedaje</span><span id="rHot"></span></li>
+      <li><span>Comidas</span><span id="rCom"></span></li>
+      <li><span>Actividades y otros</span><span id="rOtr"></span></li>
+      <li><span>Imprevistos</span><span id="rImp"></span></li>
+      <li class="total"><span>Por persona</span><span id="rPer"></span></li>
+    </ul>
+    <div class="bars" id="bars"></div>
+    <div style="margin-top:14px" class="no-print"><button class="btn btn-sm" onclick="window.print()" type="button">Imprimir presupuesto</button></div>
+  </div>
+  </div>
+<section class="howto no-print">
+  <div class="sec-head"><span class="code">[?]</span><h2>Cómo usar esta calculadora</h2></div>
+  <ol class="steps"><li><strong>Escribe el recorrido</strong><p>Pon la distancia de ida en kilómetros, elige si el viaje es redondo y agrega los kilómetros que piensas manejar en el destino.</p></li><li><strong>Datos del auto</strong><p>Escribe el rendimiento de tu auto en km por litro, el precio de la gasolina y el costo de las casetas de ida.</p></li><li><strong>Hospedaje y comidas</strong><p>Pon cuántas noches te hospedas y el precio por noche, cuánto gastan en comida por persona al día y cuántos días dura el viaje.</p></li><li><strong>Otros gastos e imprevistos</strong><p>Suma entradas, tours y recuerdos en otros gastos, y deja un colchón de 10 % para imprevistos.</p></li><li><strong>Revisa el presupuesto</strong><p>Verás el costo total, cuánto le toca a cada persona y en qué se va el dinero. Imprímelo o compártelo con quienes viajan contigo.</p></li></ol>
+</section>
+<div class="cta-video no-print">
+  <div class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg></div>
+  <div><h3>¿Te sirvió esta calculadora?</h3><p>Síguenos en YouTube para más herramientas gratuitas, tutoriales y consejos de taller.</p></div>
+  <a class="btn btn-primary" href="https://www.youtube.com/@Galf3D24?sub_confirmation=1" target="_blank" rel="noopener">Ver canal y suscribirme</a>
+</div>
+  <article class="guide">
+<h2>¿Cuánto cuesta un viaje en carretera?</h2>
+<p>Viajar en auto suele ser la forma más económica de vacacionar en familia o con amigos, sobre todo cuando son tres o más personas. Pero el costo real no es solo la gasolina: hay que sumar casetas, hospedaje, comidas, actividades y un colchón para lo que no se planea. Esta calculadora te ayuda a armar un presupuesto completo antes de salir.</p>
+<h3>Gasolina</h3>
+<p>El gasto en gasolina depende de los kilómetros totales y del rendimiento de tu auto. Un auto compacto suele rendir entre 13 y 17 km por litro en carretera, una camioneta mediana entre 9 y 12 y una pickup entre 7 y 10. Si no conoces el rendimiento de tu auto, llena el tanque, anota los kilómetros del odómetro y, en la siguiente carga, divide los kilómetros recorridos entre los litros que cargaste.</p>
+<span class="formula">Litros = km totales ÷ rendimiento (km/l)</span>
+<span class="formula">Gasolina = litros × precio por litro</span>
+<h3>Casetas</h3>
+<p>En México las autopistas de cuota pueden representar una parte importante del costo. Consulta el costo de las casetas de tu ruta en el sitio de rutas de la SCT o en apps de navegación antes de salir, y escribe el total de ida; la calculadora lo duplica si el viaje es redondo.</p>
+<h3>Hospedaje, comidas y actividades</h3>
+<p>Estos tres conceptos suelen ser los más grandes. El hospedaje se calcula por noche; las comidas, por persona y por día; y las actividades (entradas, tours, recuerdos) conviene estimarlas en un monto total. Un colchón de 10 % ayuda a cubrir imprevistos como una llanta, estacionamientos o propinas.</p>
+<h2>Ejemplo práctico</h2>
+<p>Un viaje redondo de 500 km por trayecto con 60 km extra en el destino, en un auto que rinde 12 km/l con gasolina a $24, gasta unos 88 litros, alrededor de $2,100 de gasolina. Si sumas casetas, 3 noches de hotel, comidas para 4 personas durante 4 días y actividades, verás el total y cuánto le toca a cada quien con los valores iniciales.</p>
+<h2>Consejos para ahorrar en tu viaje</h2>
+<ul>
+<li><strong>Revisa la presión de las llantas:</strong> llantas bajas aumentan el consumo de gasolina y el desgaste.</li>
+<li><strong>Maneja a velocidad constante:</strong> entre 90 y 110 km/h la mayoría de los autos rinden mejor que a 130 km/h.</li>
+<li><strong>Carga gasolina en ciudades:</strong> en algunas carreteras el precio es más alto.</li>
+<li><strong>Compara rutas libres y de cuota:</strong> la libre ahorra casetas, pero suele tomar más tiempo y gasolina.</li>
+<li><strong>Reserva el hospedaje con anticipación</strong> y considera opciones con cocina para ahorrar en comidas.</li>
+<li><strong>Haz servicio al auto antes de salir:</strong> aceite, frenos, refrigerante y llantas de refacción.</li>
+</ul>
+<h2>Preguntas frecuentes</h2>
+<details class="faq"><summary>¿Qué rendimiento pongo si no lo sé?</summary><p>Usa 12 km/l como referencia para un auto mediano en carretera. Lo ideal es medirlo con el método del tanque lleno que explicamos arriba.</p></details>
+<details class="faq"><summary>¿Conviene más ir en auto o en avión?</summary><p>Para distancias cortas y medianas con 3 o más personas, el auto suele ser más barato. Para distancias muy largas o una o dos personas, compara el costo total con boletos de avión o autobús, incluyendo el tiempo de viaje.</p></details>
+<details class="faq"><summary>¿Incluye el desgaste del auto?</summary><p>No. Si quieres un costo más real, puedes agregar en "otros gastos" una estimación de mantenimiento, por ejemplo entre 50 centavos y 1 peso por kilómetro.</p></details>
+<p><i>Los precios de gasolina, casetas y hospedaje cambian con frecuencia; usa esta calculadora como referencia y confirma los costos antes de viajar.</i></p>
+  </article>
+</div>
+
+<section class="no-print"><div class="wrap"><div class="sec-head"><span class="code">[»]</span><h2>Más calculadoras</h2></div><div class="related"><a href="mensualidades-auto.html"><small>FINANZAS PERSONALES</small>Calculadora de mensualidades de auto</a><a href="calculadora-prestamos.html"><small>FINANZAS PERSONALES</small>Calculadora de préstamos</a><a href="calculadora-financiera.html"><small>FINANZAS PERSONALES</small>Calculadora financiera de ahorro</a><a href="calculadora-viajes.html"><small>VIAJES</small>Calculadora de viajes en carretera</a><a href="costo-impresion-3d.html"><small>IMPRESIÓN 3D</small>Calculadora de costo de impresión 3D</a></div></div></section>
+<section class="no-print">
+  <div class="wrap">
+    <div class="sec-head"><span class="code">[+]</span><h2>Síguenos</h2></div>
+    <div class="follow">
+      <a href="https://www.youtube.com/@Galf3D24?sub_confirmation=1" target="_blank" rel="noopener"><div class="ico yt"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg></div><div><strong>YouTube</strong><span>Tutoriales de impresión 3D, diseño y taller</span></div></a>
+      <a href="https://www.tiktok.com/@galf3d024" target="_blank" rel="noopener"><div class="ico tt"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.3 6.3 0 1 0 5.3 6.2V8.6a8.1 8.1 0 0 0 4.7 1.5V6.8a4.8 4.8 0 0 1-4.7-4.8z"/></svg></div><div><strong>TikTok</strong><span>Impresiones, procesos y trucos rápidos</span></div></a>
+      <a href="https://www.facebook.com/Galf3D24" target="_blank" rel="noopener"><div class="ico fb"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21.9v-7.7h2.6l.4-3h-3V9.3c0-.9.3-1.5 1.5-1.5h1.6V5.1c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6v7.7h3.1z"/></svg></div><div><strong>Facebook</strong><span>Novedades, productos y contacto directo</span></div></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site">
+  <div class="wrap foot">
+    <div>
+      <img src="../assets/logo-horizontal-blanco.png" alt="Galf3D" style="height:34px;width:auto">
+      <p>© <span id="year">2026</span> Galf3D · Torreón, Coahuila, México</p>
+    </div>
+    <ul>
+      <li><a href="../index.html#herramientas">Herramientas</a></li>
+      <li><a href="../index.html#guias">Guías</a></li>
+      <li><a href="../guias/mejores-impresoras-3d.html">Mejores impresoras 3D</a></li>
+      <li><a href="../tienda.html">Tienda</a></li>
+      <li><a href="../acerca.html">Acerca de</a></li>
+      <li><a href="../contacto.html">Contacto</a></li>
+      <li><a href="../privacidad.html">Política de privacidad</a></li>
+    </ul>
+    <div class="nav-social" style="display:flex">
+      <a class="soc" href="https://www.youtube.com/@Galf3D24" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg></a>
+      <a class="soc" href="https://www.tiktok.com/@galf3d024" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.3 6.3 0 1 0 5.3 6.2V8.6a8.1 8.1 0 0 0 4.7 1.5V6.8a4.8 4.8 0 0 1-4.7-4.8z"/></svg></a>
+      <a class="soc" href="https://www.facebook.com/Galf3D24" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21.9v-7.7h2.6l.4-3h-3V9.3c0-.9.3-1.5 1.5-1.5h1.6V5.1c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6v7.7h3.1z"/></svg></a>
+    </div>
+  </div>
+</footer>
+<script src="../assets/site.js"></script>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)}, mx=G3.mxn;
+  function calc(){
+    var km=G3.num('km')*parseInt($('redondo').value,10)+G3.num('extraKm');
+    var lit=G3.num('rend')>0? km/G3.num('rend') : 0, gas=lit*G3.num('litro');
+    var cas=G3.num('casetas')*parseInt($('redondo').value,10);
+    var hot=G3.num('noches')*G3.num('hotel'), pers=Math.max(1,G3.num('pers'));
+    var com=G3.num('comida')*pers*G3.num('dias'), otr=G3.num('otros');
+    var sub=gas+cas+hot+com+otr, imp=sub*G3.num('colchon')/100, tot=sub+imp;
+    $('rTot').textContent=mx(tot);
+    $('rSub').textContent=G3.fmt(km,0)+' km · '+G3.fmt(pers,0)+' personas · '+mx(tot/pers)+' por persona';
+    $('rKm').textContent=G3.fmt(km,0)+' km'; $('rLit').textContent=G3.fmt(lit,1)+' l';
+    $('rGas').textContent=mx(gas); $('rCas').textContent=mx(cas); $('rHot').textContent=mx(hot);
+    $('rCom').textContent=mx(com); $('rOtr').textContent=mx(otr); $('rImp').textContent=mx(imp); $('rPer').textContent=mx(tot/pers);
+    var parts=[['Gasolina',gas],['Casetas',cas],['Hospedaje',hot],['Comidas',com],['Otros',otr+imp]];
+    $('bars').innerHTML=parts.map(function(p){var pc=tot>0?p[1]/tot*100:0;return '<div class="bar"><span>'+p[0]+'</span><div class="track"><div class="fill" style="width:'+pc.toFixed(1)+'%"></div></div><span class="pct">'+pc.toFixed(0)+'%</span></div>';}).join('');
+  }
+  G3.watch(['km','redondo','extraKm','pers','rend','litro','casetas','noches','hotel','comida','dias','otros','colchon'],calc);
+})();
+</script>
+</body>
+</html>
